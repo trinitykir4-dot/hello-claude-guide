@@ -1,8 +1,9 @@
-# Hello Claude - a field guide for Louise
+# Hello Claude - a field guide for designers
 
 A one-page web guide for a product designer switching from ChatGPT to Claude.
 Covers the ChatGPT-to-Claude vocabulary, the apps (claude.ai, Claude Desktop
-for Mac, mobile, Claude Code), the model family, Cowork, core concepts, and a
+for Mac, mobile, Claude Code), the model family, Cowork, tokens and the
+context window, three design skills worth installing, working habits, and a
 first-week checklist.
 
 Single static file: `index.html`. No build step, no dependencies except the
@@ -18,4 +19,4 @@ open index.html
 
 Made for GitHub Pages: serve the repo root and `index.html` is the site.
 
-Internal guide for the B2Spin design team. Not an official Anthropic publication.
+An internal onboarding guide. Not an official Anthropic publication.
