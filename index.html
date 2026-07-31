@@ -97,7 +97,9 @@
   }
 
   /* ---------- Section scaffolding ---------- */
-  section { padding: 84px 0; }
+  /* section.wrap, not section: .wrap's padding shorthand would otherwise win on specificity */
+  section.wrap { padding: 84px 24px; }
+  section, div#cowork, header#top { scroll-margin-top: 72px; }
   .sec-head { max-width: 62ch; margin-bottom: 44px; }
   .eyebrow {
     font-size: 12px; text-transform: uppercase; letter-spacing: .16em;
@@ -106,7 +108,7 @@
   h2 { font-size: clamp(30px, 4vw, 44px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.08; }
   .sec-head p { margin-top: 16px; color: var(--ink-soft); font-size: 17px; }
   .divider { border: none; border-top: 1px solid var(--line); max-width: 1200px; margin: 0 auto; }
-  @media (max-width: 860px) { section { padding: 56px 0; } }
+  @media (max-width: 860px) { section.wrap { padding: 56px 24px; } }
 
   /* ---------- TLDR bento ---------- */
   .bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
@@ -279,7 +281,7 @@
   @media (max-width: 720px) { .tips { grid-template-columns: 1fr; } }
 
   /* ---------- Footer ---------- */
-  footer { border-top: 1px solid var(--line); padding: 40px 0 48px; margin-top: 40px; }
+  footer.wrap { border-top: 1px solid var(--line); padding: 40px 24px 48px; margin-top: 40px; }
   .foot-inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 14px; color: var(--ink-soft); }
   footer a { color: var(--accent); text-decoration: none; font-weight: 500; }
   footer a:hover { text-decoration: underline; }
