@@ -268,6 +268,11 @@
     background: var(--ink); color: var(--paper); padding: 11px 16px; border-radius: 8px;
     overflow-x: auto; white-space: nowrap;
   }
+  .prompt {
+    display: block; margin-top: 16px; font-family: var(--mono); font-size: 13px;
+    background: var(--ink); color: var(--paper); padding: 18px 20px; border-radius: 8px;
+    white-space: pre-wrap; line-height: 1.6;
+  }
   .skills-note { margin-top: 22px; font-size: 15px; color: var(--ink-soft); max-width: 68ch; line-height: 1.6; }
   @media (max-width: 860px) { .skill-card { grid-template-columns: 1fr; gap: 12px; } }
 
@@ -307,6 +312,7 @@
       <a href="#cowork">Cowork</a>
       <a href="#code">Claude Code</a>
       <a href="#skills">Skills</a>
+      <a href="#catalog">Your catalog</a>
       <a href="#tips">Tips</a>
       <a href="#glossary">Glossary</a>
     </div>
@@ -671,8 +677,8 @@
 
 <section id="skills" class="wrap">
   <div class="sec-head">
-    <h2>Three design skills to install</h2>
-    <p>Skills are add-on instruction packs from an open catalog at skills.sh. These three turn Claude into a sharper design partner. Each installs with one command in Terminal, and Claude Code picks them up on the next session.</p>
+    <h2>Three design skills to start with</h2>
+    <p>Skills are add-on instruction packs from an open catalog at skills.sh. A skill is a folder of instructions Claude applies on its own when the task matches &mdash; the portable version of Cursor's rules, working across chat, Cowork and Claude Code. These three turn Claude into a sharper design partner. Each installs with one command in Terminal, and Claude Code picks them up on the next session.</p>
   </div>
   <div class="skill-card">
     <div class="skill-name">
@@ -705,6 +711,118 @@
     </div>
   </div>
   <p class="skills-note">How to install: open Terminal on your Mac, paste one line from above, press Return. The skill lands in your Claude skills folder and loads by itself. Not a Terminal person? Paste the same line into Claude Code and ask it to run the install for you.</p>
+</section>
+
+<hr class="divider">
+
+<section id="more-skills" class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">Once those feel normal</div>
+    <h2>Five more packs worth having</h2>
+    <p>Installed exactly the same way. Adding them costs nothing until a task matches the description &mdash; a skill sits inert on disk until Claude decides it is relevant.</p>
+  </div>
+  <div class="skill-card">
+    <div class="skill-name">
+      <h3>accessibility</h3>
+      <a href="https://github.com/addyosmani/web-quality-skills" rel="noopener">GitHub repo</a>
+    </div>
+    <div class="skill-body">
+      <p>A WCAG 2.2 audit: contrast, keyboard navigation, screen-reader support, markup semantics. Written by Addy Osmani, a web performance engineer at Google. Reach for it whenever you hand markup specs to a developer. Performance, Core Web Vitals and SEO skills arrive in the same pack.</p>
+      <code class="cmd">npx skills add addyosmani/web-quality-skills</code>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-name">
+      <h3>extract-design-system</h3>
+      <a href="https://skills.sh/arvindrk/extract-design-system/extract-design-system" rel="noopener">skills.sh page</a>
+    </div>
+    <div class="skill-body">
+      <p>Point it at any live page and it pulls the fonts, colours and spacing into starter token files. The quickest way to see what a site actually ships, and to compare that against the design system in Figma.</p>
+      <code class="cmd">npx skills add arvindrk/extract-design-system</code>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-name">
+      <h3>stop-slop</h3>
+      <a href="https://skills.sh/hardikpandya/stop-slop/stop-slop" rel="noopener">skills.sh page</a>
+    </div>
+    <div class="skill-body">
+      <p>Strips the AI fingerprint out of prose: throat-clearing openers, the endless &ldquo;not X but Y&rdquo;, the dramatic one-line paragraph, the em dash before a revelation. Scores the text and lists concrete replacements rather than rewriting behind your back.</p>
+      <code class="cmd">npx skills add hardikpandya/stop-slop</code>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-name">
+      <h3>marketingskills</h3>
+      <a href="https://github.com/coreyhaines31/marketingskills" rel="noopener">GitHub repo</a>
+    </div>
+    <div class="skill-body">
+      <p>A large marketing pack, of which three earn their place for a designer. <em>copywriting</em> writes page copy from scratch, after pulling the job of the page, the audience and the product out of you first. <em>copy-editing</em> runs seven passes over copy that already exists. <em>cro</em> explains why a page or a form does not convert, from nothing but a link.</p>
+      <code class="cmd">npx skills add coreyhaines31/marketingskills</code>
+    </div>
+  </div>
+  <div class="skill-card">
+    <div class="skill-name">
+      <h3>productskills</h3>
+      <a href="https://github.com/assimovt/productskills" rel="noopener">GitHub repo</a>
+    </div>
+    <div class="skill-body">
+      <p>Research and discovery, each skill built on a named framework: <em>user-interview</em> on the Mom Test, <em>research-synthesis</em> for turning notes into insights, <em>opportunity-mapping</em> after Teresa Torres, <em>prd-writing</em>. Worth a look if you run interviews or usability sessions.</p>
+      <code class="cmd">npx skills add assimovt/productskills</code>
+    </div>
+  </div>
+  <p class="skills-note">One more that pays for itself: <code>npx skills add vercel-labs/skills</code> installs <em>find-skills</em>, which answers &ldquo;is there a skill for this?&rdquo; by searching the public repositories for you.</p>
+</section>
+
+<hr class="divider">
+
+<section id="catalog" class="wrap">
+  <div class="sec-head">
+    <div class="eyebrow">The thing nobody tells you</div>
+    <h2>Keep a catalog of what you installed</h2>
+    <p>Claude has no built-in list of your skills. After a dozen installs you stop remembering what you have, and a skill you have forgotten is a skill you never use. The fix is a page you can open and search &mdash; one that rebuilds itself from the folder where the skills actually live, and that you can publish so it is one bookmark away.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="step-n">1</div>
+      <div>
+        <h3>Open Claude Code in an empty folder</h3>
+        <p>In Terminal, three commands. The folder holds the generator, not the skills themselves.</p>
+        <code class="cmd">mkdir ~/skills-catalog &amp;&amp; cd ~/skills-catalog &amp;&amp; claude</code>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-n">2</div>
+      <div>
+        <h3>Paste this and let it work</h3>
+        <p>It reads your skills folder, writes one self-contained page, and gives you a way to rebuild it later.</p>
+        <code class="prompt">Build me a single-file catalog of the Agent Skills installed on this Mac.
+
+Read every folder in ~/.claude/skills, and ~/.agents/skills as well if it exists &mdash; the skills CLI installs there and symlinks into ~/.claude/skills. For each skill parse SKILL.md: the name, the description from the YAML front matter, the character count, whether it has a slash command, and whether it ships extra files.
+
+Generate one self-contained index.html: no build step, no dependencies, all CSS and JS inline. It needs a card per skill with name, one-line description and size; a search box that filters as I type; filter chips by group, the group inferred from the skill's own description; and a header showing how many skills are installed and when the page was built.
+
+Also write a refresh script I can run after installing anything, and a JSON file holding my own hand-written descriptions, so rebuilding never overwrites wording I have edited.
+
+Then tell me, step by step, how to publish it to GitHub Pages, assuming I have never used git in the terminal.</code>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-n">3</div>
+      <div>
+        <h3>Publish it</h3>
+        <p>Follow the steps Claude Code gives you at the end. You will end up with a private-looking but public URL of the form <em>your-name.github.io/skills-catalog</em>. Keep it public if you want to share it with the team, and keep company detail out of the descriptions if you do.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-n">4</div>
+      <div>
+        <h3>Make it keep itself current</h3>
+        <p>Ask for one more thing: <em>&ldquo;add a background job that rebuilds and republishes the page whenever my skills folder changes&rdquo;</em>. After that the catalog is never stale, and you never again wonder what you installed three weeks ago.</p>
+      </div>
+    </div>
+  </div>
+  <p class="skills-note">Worth knowing before you start: the page counts what is <strong>installed</strong>, not what is useful. Mine sits at 151 because packs arrive in bulk, and perhaps forty of those actually touch my work. A catalog is how you notice that.</p>
 </section>
 
 <hr class="divider">
