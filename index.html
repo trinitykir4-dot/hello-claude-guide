@@ -292,6 +292,14 @@
   footer a:hover { text-decoration: underline; }
 
 </style>
+<style id="typo-sweep">
+/* typography: balanced headings, no lone last words, readable line length */
+:where(h1,h2,h3,h4,h5,h6){text-wrap:balance}
+:where(p,li,dd,dt,figcaption,blockquote,td,th,summary,small,footer){text-wrap:pretty}
+:where(p,li,dd,figcaption,blockquote){max-width:34em}
+.skill-card > *, .step > * { min-width: 0; }
+.dict-to small, .model-desc, .cowork-note, .foot-inner > div, .skills-note { max-width: 34em; }
+</style>
 </head>
 <body>
 
@@ -323,10 +331,10 @@
   <div class="hero-grid">
     <div>
       <h1>You know Cursor.<br>Meet <em>Claude</em>.</h1>
-      <p class="hero-sub">A field guide for designers coming from Cursor: what maps to what, and where Claude works differently.</p>
+      <p class="hero-sub">A field guide for designers coming from Cursor: what maps to what, and where Claude works differently.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#tldr">Start with the TLDR</a>
-        <a class="btn btn-ghost" href="#dictionary">Jump to the dictionary</a>
+        <a class="btn btn-primary" href="#tldr">Start with the TLDR</a>
+        <a class="btn btn-ghost" href="#dictionary">Jump to the dictionary</a>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true">
@@ -360,36 +368,36 @@
 <section id="tldr" class="wrap">
   <div class="sec-head">
     <div class="eyebrow">The 60-second version</div>
-    <h2>Seven things to know before your first chat</h2>
+    <h2>Seven things to know before your first chat</h2>
   </div>
   <div class="bento">
     <div class="cell cell-wide">
-      <h3>Claude is made by Anthropic</h3>
-      <p>Claude is the assistant, Anthropic is the company behind it. You have already been using Claude models inside Cursor. Now you get the tools Anthropic builds around them.</p>
+      <h3>Claude is made by Anthropic</h3>
+      <p>Claude is the assistant, Anthropic is the company behind it. You have already been using Claude models inside Cursor. Now you get the tools Anthropic builds around them.</p>
     </div>
     <div class="cell cell-tall cell-accent">
-      <h3>Claude is not an editor</h3>
-      <p>The biggest shift. Cursor was your workspace; Claude is a separate assistant you open next to your tools.</p>
+      <h3>Claude is not an editor</h3>
+      <p>The biggest shift. Cursor was your workspace; Claude is a separate assistant you open next to your tools.</p>
     </div>
     <div class="cell cell-third">
-      <h3>Artifacts are new to you</h3>
-      <p>Claude builds documents and working prototypes in a side panel, shareable by link. Cursor has nothing like it.</p>
+      <h3>Artifacts are new to you</h3>
+      <p>Claude builds documents and working prototypes in a side panel, shareable by link. Cursor has nothing like it.</p>
     </div>
     <div class="cell cell-third cell-wash">
-      <h3>Cowork covers the non-code half</h3>
-      <p>Decks, research, messy folders: work Cursor never touched. This is where most of your day will go.</p>
+      <h3>Cowork covers the non-code half</h3>
+      <p>Decks, research, messy folders: work Cursor never touched. This is where most of your day will go.</p>
     </div>
     <div class="cell cell-third">
       <h3>Claude Code = Composer</h3>
-      <p>The agent that plans and edits across many files. Closest thing to what you already know.</p>
+      <p>The agent that plans and edits across many files. Closest thing to what you already know.</p>
     </div>
     <div class="cell cell-half">
       <h3>No Tab completions</h3>
-      <p>Claude has no inline autocomplete. If you lean on Cursor's Tab, keep Cursor open for that one job.</p>
+      <p>Claude has no inline autocomplete. If you lean on Cursor’s Tab, keep Cursor open for that one job.</p>
     </div>
     <div class="cell cell-half">
-      <h3>Long documents are a superpower</h3>
-      <p>Claude reads long files in one go. Paste a whole research report or drop a big PDF and ask questions against all of it.</p>
+      <h3>Long documents are a superpower</h3>
+      <p>Claude reads long files in one go. Paste a whole research report or drop a big PDF and ask questions against all of it.</p>
     </div>
   </div>
 </section>
@@ -398,69 +406,69 @@
 
 <section id="dictionary" class="wrap">
   <div class="sec-head">
-    <h2>The dictionary: Cursor to Claude</h2>
-    <p>Every term you already use, and what it is called here.</p>
+    <h2>The dictionary: Cursor to Claude</h2>
+    <p>Every term you already use, and what it is called here.</p>
   </div>
   <div class="dict">
     <div class="dict-row">
-      <div class="dict-from">Cursor, the editor you live in</div>
+      <div class="dict-from">Cursor, the editor you live in</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Three separate surfaces<small>Claude is not an editor. You get a chat app, a Mac app with Cowork, and Claude Code as the agent.</small></div>
+      <div class="dict-to">Three separate surfaces<small>Claude is not an editor. You get a chat app, a Mac app with Cowork, and Claude Code as the agent.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">Chat panel (Cmd+L)</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Claude chat<small>Same conversation habit, at claude.ai or in the Mac app. Wider than code: it answers about anything.</small></div>
+      <div class="dict-to">Claude chat<small>Same conversation habit, at claude.ai or in the Mac app. Wider than code: it answers about anything.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">Composer, agent mode (Cmd+I)</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Claude Code<small>Plans a change, edits across many files, runs the result, fixes what broke. Your closest landmark.</small></div>
+      <div class="dict-to">Claude Code<small>Plans a change, edits across many files, runs the result, fixes what broke. Your closest landmark.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">Tab completions</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">No equivalent<small>Claude has no inline autocomplete. Nothing to learn here; keep Cursor open if you rely on it.</small></div>
+      <div class="dict-to">No equivalent<small>Claude has no inline autocomplete. Nothing to learn here; keep Cursor open if you rely on it.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">@file and @folder</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">@-mentions, Projects, Cowork folders<small>Same idea, three routes: mention a file in Claude Code, park lasting context in a Project, or hand Cowork a whole folder.</small></div>
+      <div class="dict-to">@-mentions, Projects, Cowork folders<small>Same idea, three routes: mention a file in Claude Code, park lasting context in a Project, or hand Cowork a whole folder.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">@docs and @web</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Web search and Research<small>Search is built in. Research digs for several minutes and writes a report with sources.</small></div>
+      <div class="dict-to">Web search and Research<small>Search is built in. Research digs for several minutes and writes a report with sources.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">.cursor/rules files</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">CLAUDE.md and Skills<small>CLAUDE.md is the project's standing instructions. Skills are reusable packs Claude applies on its own.</small></div>
+      <div class="dict-to">CLAUDE.md and Skills<small>CLAUDE.md is the project’s standing instructions. Skills are reusable packs Claude applies on its own.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">MCP servers</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Connectors<small>The same open standard, invented by Anthropic. Figma, Slack, Notion, Drive. Your existing server configs port over.</small></div>
+      <div class="dict-to">Connectors<small>The same open standard, invented by Anthropic. Figma, Slack, Notion, Drive. Your existing server configs port over.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">Model picker with Auto</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Model picker, no Auto<small>Only Claude models, and you choose. Sonnet 5 is the sane default.</small></div>
+      <div class="dict-to">Model picker, no Auto<small>Only Claude models, and you choose. Sonnet 5 is the sane default.</small></div>
     </div>
     <div class="dict-row">
       <div class="dict-from">Monthly credit budget</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Rolling usage windows<small>Instead of a monthly pot, you get a budget that refills over hours. See tokens below.</small></div>
+      <div class="dict-to">Rolling usage windows<small>Instead of a monthly pot, you get a budget that refills over hours. See tokens below.</small></div>
     </div>
     <div class="dict-row">
-      <div class="dict-from">Nothing in Cursor</div>
+      <div class="dict-from">Nothing in Cursor</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Cowork<small>An agent for work that is not code: decks, research, spreadsheets, hundreds of loose files.</small></div>
+      <div class="dict-to">Cowork<small>An agent for work that is not code: decks, research, spreadsheets, hundreds of loose files.</small></div>
     </div>
     <div class="dict-row">
-      <div class="dict-from">Nothing in Cursor</div>
+      <div class="dict-from">Nothing in Cursor</div>
       <div class="dict-arrow" aria-hidden="true">→</div>
-      <div class="dict-to">Artifacts<small>Documents and running prototypes built in a side panel, publishable as a link.</small></div>
+      <div class="dict-to">Artifacts<small>Documents and running prototypes built in a side panel, publishable as a link.</small></div>
     </div>
   </div>
 </section>
@@ -470,37 +478,37 @@
 <section id="apps" class="wrap">
   <div class="sec-head">
     <h2>Where Claude lives</h2>
-    <p>Four doors into the same assistant. Start with the first two.</p>
+    <p>Four doors into the same assistant. Start with the first two.</p>
   </div>
   <div class="apps">
     <div class="app-card primary">
       <div class="app-kind">Your daily driver</div>
-      <h3>Claude Desktop for Mac</h3>
-      <p>The native Mac app, with three tabs: Chat, Cowork, and Code. Everything from the web version, plus things a browser tab cannot do:</p>
+      <h3>Claude Desktop for Mac</h3>
+      <p>The native Mac app, with three tabs: Chat, Cowork, and Code. Everything from the web version, plus things a browser tab cannot do:</p>
       <ul>
-        <li>Cowork: Claude works directly with files in folders you choose</li>
-        <li>Quick Entry: a keyboard shortcut that summons Claude from any app</li>
-        <li>Screenshots and on-screen context without uploading by hand</li>
-        <li>Connectors to local tools, like Figma on your machine</li>
+        <li>Cowork: Claude works directly with files in folders you choose</li>
+        <li>Quick Entry: a keyboard shortcut that summons Claude from any app</li>
+        <li>Screenshots and on-screen context without uploading by hand</li>
+        <li>Connectors to local tools, like Figma on your machine</li>
       </ul>
-      <p>Download it from claude.ai/download and sign in with your work account.</p>
+      <p>Download it from claude.ai/download and sign in with your work account.</p>
     </div>
     <div class="app-card">
-      <div class="app-kind">In the browser</div>
+      <div class="app-kind">In the browser</div>
       <h3>claude.ai</h3>
-      <p>The web app. Chats, Projects, Artifacts, Research: the full experience, no install. Good place to start on day one.</p>
+      <p>The web app. Chats, Projects, Artifacts, Research: the full experience, no install. Good place to start on day one.</p>
     </div>
     <div class="app-card">
-      <div class="app-kind">On the go</div>
-      <h3>iOS and Android</h3>
-      <p>Phone apps with voice input, camera, and photo understanding. Chats sync with desktop and web.</p>
+      <div class="app-kind">On the go</div>
+      <h3>iOS and Android</h3>
+      <p>Phone apps with voice input, camera, and photo understanding. Chats sync with desktop and web.</p>
     </div>
   </div>
   <div class="apps" style="margin-top:16px; grid-template-columns: 1fr;">
     <div class="app-card">
       <div class="app-kind">For building software</div>
       <h3>Claude Code</h3>
-      <p>The agent that does what Composer did: reads a codebase, plans, writes code, runs it, fixes what broke. It lives in the terminal, in the Mac app's Code tab, on the web, and as a VS Code or JetBrains extension. Note the difference: it sits beside your editor rather than inside it. More below.</p>
+      <p>The agent that does what Composer did: reads a codebase, plans, writes code, runs it, fixes what broke. It lives in the terminal, in the Mac app’s Code tab, on the web, and as a VS Code or JetBrains extension. Note the difference: it sits beside your editor rather than inside it. More below.</p>
     </div>
   </div>
 </section>
@@ -510,27 +518,27 @@
 <section id="models" class="wrap">
   <div class="sec-head">
     <h2>The models, translated</h2>
-    <p>Cursor let you pick across vendors and fall back on Auto. Here the list is shorter, all Claude, and there is no Auto: the choice is yours. The picker sits at the bottom of the chat box.</p>
+    <p>Cursor let you pick across vendors and fall back on Auto. Here the list is shorter, all Claude, and there is no Auto: the choice is yours. The picker sits at the bottom of the chat box.</p>
   </div>
   <div class="models">
     <div class="model-row">
-      <div class="model-name">Sonnet 5</div>
-      <div class="model-desc">The everyday model. Fast, smart, great at writing and analysis. Your default for most work.</div>
+      <div class="model-name">Sonnet 5</div>
+      <div class="model-desc">The everyday model. Fast, smart, great at writing and analysis. Your default for most work.</div>
       <div class="model-tag hot">Start here</div>
     </div>
     <div class="model-row">
-      <div class="model-name">Opus 5</div>
-      <div class="model-desc">The deep worker. Slower and more thorough. Pick it for complex analysis, long documents, and work where quality beats speed.</div>
+      <div class="model-name">Opus 5</div>
+      <div class="model-desc">The deep worker. Slower and more thorough. Pick it for complex analysis, long documents, and work where quality beats speed.</div>
       <div class="model-tag">Hard problems</div>
     </div>
     <div class="model-row">
-      <div class="model-name">Fable 5</div>
-      <div class="model-desc">The newest top-tier model, above Opus in capability. For the hardest reasoning and judgment calls.</div>
+      <div class="model-name">Fable 5</div>
+      <div class="model-desc">The newest top-tier model, above Opus in capability. For the hardest reasoning and judgment calls.</div>
       <div class="model-tag">Maximum depth</div>
     </div>
     <div class="model-row">
-      <div class="model-name">Haiku 4.5</div>
-      <div class="model-desc">The quick one. Instant answers for simple questions and small edits.</div>
+      <div class="model-name">Haiku 4.5</div>
+      <div class="model-desc">The quick one. Instant answers for simple questions and small edits.</div>
       <div class="model-tag">Speed</div>
     </div>
   </div>
@@ -541,32 +549,32 @@
     <div class="block-dark-inner">
       <div class="sec-head">
         <div class="eyebrow">The headline feature</div>
-        <h2>Cowork: Claude with its hands on your files</h2>
-        <p>Chat answers questions. Cowork does the work. You point Claude at a folder on your Mac, describe the outcome, and it works through the task like a colleague sitting at your desk.</p>
+        <h2>Cowork: Claude with its hands on your files</h2>
+        <p>Chat answers questions. Cowork does the work. You point Claude at a folder on your Mac, describe the outcome, and it works through the task like a colleague sitting at your desk.</p>
       </div>
       <div class="cowork-grid">
         <div class="cowork-col">
-          <h3>What it looks like in practice</h3>
+          <h3>What it looks like in practice</h3>
           <ul>
-            <li>Point it at a folder of user-research notes and get a structured findings deck</li>
-            <li>Hand it 40 screenshots and get them renamed, sorted, and catalogued</li>
-            <li>Give it a messy export and get a clean, well-named file structure back</li>
-            <li>Ask for a competitive teardown and get a written report saved next to your sources</li>
+            <li>Point it at a folder of user-research notes and get a structured findings deck</li>
+            <li>Hand it 40 screenshots and get them renamed, sorted, and catalogued</li>
+            <li>Give it a messy export and get a clean, well-named file structure back</li>
+            <li>Ask for a competitive teardown and get a written report saved next to your sources</li>
           </ul>
         </div>
         <div class="cowork-col">
           <h3>How it behaves</h3>
           <ul>
-            <li>It touches only the folders you hand it</li>
-            <li>It works in steps you can watch, pause, and redirect</li>
-            <li>It asks before doing anything risky or destructive</li>
+            <li>It touches only the folders you hand it</li>
+            <li>It works in steps you can watch, pause, and redirect</li>
+            <li>It asks before doing anything risky or destructive</li>
             <li>Long tasks keep running while you do something else</li>
-            <li>With the Claude extension for Chrome, it can act in the browser too</li>
+            <li>With the Claude extension for Chrome, it can act in the browser too</li>
           </ul>
         </div>
       </div>
       <div class="cowork-note">
-        <strong>Where to find it:</strong> open Claude Desktop and switch to the Cowork tab (it needs an Apple-silicon Mac). Pick a folder, describe the result you want, and let it run. Start with a copy of your files until you trust the workflow.
+        <strong>Where to find it:</strong> open Claude Desktop and switch to the Cowork tab (it needs an Apple-silicon Mac). Pick a folder, describe the result you want, and let it run. Start with a copy of your files until you trust the workflow.
       </div>
     </div>
   </div>
@@ -577,24 +585,24 @@
 <section id="code" class="wrap">
   <div class="sec-head">
     <h2>Claude Code, coming from Composer</h2>
-    <p>The part of Claude you already know how to use, and the three ways it behaves differently.</p>
+    <p>The part of Claude you already know how to use, and the three ways it behaves differently.</p>
   </div>
   <div class="bento">
     <div class="cell cell-half">
       <h3>What carries over</h3>
-      <p>Describe a change in plain language, get a plan and edits across many files, run the result, iterate. Same loop as Composer. You still art-direct rather than read code: "more space above the cards", "the transition feels slow".</p>
+      <p>Describe a change in plain language, get a plan and edits across many files, run the result, iterate. Same loop as Composer. You still art-direct rather than read code: “more space above the cards”, “the transition feels slow”.</p>
     </div>
     <div class="cell cell-half cell-wash">
       <h3>It sits beside your editor</h3>
-      <p>Composer was a panel inside Cursor. Claude Code is its own thing: a terminal command, the Code tab in the Mac app, a web version, or an editor extension in a sidebar. Your editor stays open next to it.</p>
+      <p>Composer was a panel inside Cursor. Claude Code is its own thing: a terminal command, the Code tab in the Mac app, a web version, or an editor extension in a sidebar. Your editor stays open next to it.</p>
     </div>
     <div class="cell cell-wide">
       <h3>What you give up, honestly</h3>
-      <p>Two things. Tab completions have no counterpart, so quick edits you used to type yourself now go through the agent or through your own hands. Diff review is less inline than Cursor's: you read changes in the app or the terminal instead of the editor margin. Plenty of people keep Cursor installed for those two jobs alone.</p>
+      <p>Two things. Tab completions have no counterpart, so quick edits you used to type yourself now go through the agent or through your own hands. Diff review is less inline than Cursor’s: you read changes in the app or the terminal instead of the editor margin. Plenty of people keep Cursor installed for those two jobs alone.</p>
     </div>
     <div class="cell cell-tall">
-      <h3>Reach for Cowork first</h3>
-      <p>Most of a designer's week is not code. Decks, research, file cleanup: that is Cowork. Open Claude Code when the task is genuinely "build me a working thing".</p>
+      <h3>Reach for Cowork first</h3>
+      <p>Most of a designer’s week is not code. Decks, research, file cleanup: that is Cowork. Open Claude Code when the task is genuinely “build me a working thing”.</p>
     </div>
   </div>
 </section>
@@ -604,42 +612,42 @@
 <section id="concepts" class="wrap">
   <div class="sec-head">
     <h2>Five concepts worth knowing</h2>
-    <p>Open the ones you are curious about. Each is a two-minute read.</p>
+    <p>Open the ones you are curious about. Each is a two-minute read.</p>
   </div>
   <div class="concepts">
     <details>
       <summary>Projects</summary>
       <div class="details-body">
-        <p>A Project is a workspace for one stream of work: a product area, a client, a recurring task. You add files (brand guidelines, specs, research) and write instructions once. Every chat inside the Project knows all of it.</p>
-        <p>Cursor's @docs lasted one session. A Project lasts. Make one per product you design for, load it with the brand and product context, and stop re-attaching the same files.</p>
+        <p>A Project is a workspace for one stream of work: a product area, a client, a recurring task. You add files (brand guidelines, specs, research) and write instructions once. Every chat inside the Project knows all of it.</p>
+        <p>Cursor’s @docs lasted one session. A Project lasts. Make one per product you design for, load it with the brand and product context, and stop re-attaching the same files.</p>
       </div>
     </details>
     <details>
       <summary>Artifacts</summary>
       <div class="details-body">
-        <p>When you ask Claude to make something with structure (a document, a landing page, a diagram, a small interactive tool), it opens in a panel next to the chat. That is an artifact. You iterate on it in place: "tighten the intro", "make the chart bigger".</p>
-        <p>Artifacts can be real, working mini-apps: a calculator, a survey form, an interactive mockup. You can publish one to a link and send it to anyone, with no repository and no deploy.</p>
+        <p>When you ask Claude to make something with structure (a document, a landing page, a diagram, a small interactive tool), it opens in a panel next to the chat. That is an artifact. You iterate on it in place: “tighten the intro”, “make the chart bigger”.</p>
+        <p>Artifacts can be real, working mini-apps: a calculator, a survey form, an interactive mockup. You can publish one to a link and send it to anyone, with no repository and no deploy.</p>
       </div>
     </details>
     <details>
       <summary>Skills</summary>
       <div class="details-body">
-        <p>Closest thing to your .cursor/rules, but portable. A skill is a packaged way of doing one kind of task well: a deck-building method, a brand-voice checklist, a file-naming convention. Once added, Claude applies it when the task matches, across chat, Cowork, and Claude Code.</p>
-        <p>Teams share skills, so "how we write specs on this team" can become something Claude knows by default. Three design-specific skills are covered a little further down.</p>
+        <p>Closest thing to your .cursor/rules, but portable. A skill is a packaged way of doing one kind of task well: a deck-building method, a brand-voice checklist, a file-naming convention. Once added, Claude applies it when the task matches, across chat, Cowork, and Claude Code.</p>
+        <p>Teams share skills, so “how we write specs on this team” can become something Claude knows by default. Three design-specific skills are covered a little further down.</p>
       </div>
     </details>
     <details>
-      <summary>Connectors and MCP</summary>
+      <summary>Connectors and MCP</summary>
       <div class="details-body">
-        <p>Connectors let Claude reach into the tools where work actually lives: Figma, Slack, Notion, Google Drive, Monday. Connect Figma and Claude can read a file you link. Connect Slack and it can find that thread from last month.</p>
-        <p>You already know this part: MCP (Model Context Protocol) is the same standard Cursor uses for its servers, invented by Anthropic. Server configs move over with little or no change.</p>
+        <p>Connectors let Claude reach into the tools where work actually lives: Figma, Slack, Notion, Google Drive, Monday. Connect Figma and Claude can read a file you link. Connect Slack and it can find that thread from last month.</p>
+        <p>You already know this part: MCP (Model Context Protocol) is the same standard Cursor uses for its servers, invented by Anthropic. Server configs move over with little or no change.</p>
       </div>
     </details>
     <details>
-      <summary>Memory and extended thinking</summary>
+      <summary>Memory and extended thinking</summary>
       <div class="details-body">
-        <p>Memory: Claude keeps useful context between conversations, like what you work on and how you like output formatted. Everything it remembers is visible and editable in settings.</p>
-        <p>Extended thinking: Claude can reason longer before answering hard problems. The newest models judge the needed depth themselves, so you notice better answers on harder questions without touching a switch.</p>
+        <p>Memory: Claude keeps useful context between conversations, like what you work on and how you like output formatted. Everything it remembers is visible and editable in settings.</p>
+        <p>Extended thinking: Claude can reason longer before answering hard problems. The newest models judge the needed depth themselves, so you notice better answers on harder questions without touching a switch.</p>
       </div>
     </details>
   </div>
@@ -649,25 +657,25 @@
 
 <section id="context" class="wrap">
   <div class="sec-head">
-    <h2>Tokens and the context window</h2>
-    <p>Two words behind most "why is it acting like this" moments. Two minutes to understand them.</p>
+    <h2>Tokens and the context window</h2>
+    <p>Two words behind most “why is it acting like this” moments. Two minutes to understand them.</p>
   </div>
   <div class="ctx-grid">
     <div class="ctx-card">
       <h3>Tokens</h3>
-      <p>The unit all AI text is measured in: roughly three quarters of an English word. Everything you send and everything Claude answers costs tokens, and usage limits count them, not messages. A short question is cheap. A 60-page PDF plus a long answer is not.</p>
+      <p>The unit all AI text is measured in: roughly three quarters of an English word. Everything you send and everything Claude answers costs tokens, and usage limits count them, not messages. A short question is cheap. A 60-page PDF plus a long answer is not.</p>
     </div>
     <div class="ctx-card">
       <h3>The context window</h3>
-      <p>The working memory of one chat: your messages, the files you attached, and Claude's answers, all held at once. Claude's window is large, which is why whole reports fit. It is still finite: in a chat that runs for days, early details lose focus and answers slow down.</p>
+      <p>The working memory of one chat: your messages, the files you attached, and Claude’s answers, all held at once. Claude’s window is large, which is why whole reports fit. It is still finite: in a chat that runs for days, early details lose focus and answers slow down.</p>
     </div>
     <div class="ctx-card ctx-practice">
-      <h3>What this changes in practice</h3>
+      <h3>What this changes in practice</h3>
       <ul>
-        <li>One task per chat. A fresh chat is free; a bloated one costs quality.</li>
-        <li>Durable context (brand, product, tone) belongs in a Project, not pasted into each conversation.</li>
-        <li>Heavy work (Cowork runs, huge files, deep research) burns tokens faster than chat. Plan the big runs, do not idle them.</li>
-        <li>If you hit a usage limit mid-day, it resets after a few hours. Switching to a lighter model stretches the budget.</li>
+        <li>One task per chat. A fresh chat is free; a bloated one costs quality.</li>
+        <li>Durable context (brand, product, tone) belongs in a Project, not pasted into each conversation.</li>
+        <li>Heavy work (Cowork runs, huge files, deep research) burns tokens faster than chat. Plan the big runs, do not idle them.</li>
+        <li>If you hit a usage limit mid-day, it resets after a few hours. Switching to a lighter model stretches the budget.</li>
       </ul>
     </div>
   </div>
@@ -677,8 +685,8 @@
 
 <section id="skills" class="wrap">
   <div class="sec-head">
-    <h2>Three design skills to start with</h2>
-    <p>Skills are add-on instruction packs from an open catalog at skills.sh. A skill is a folder of instructions Claude applies on its own when the task matches &mdash; the portable version of Cursor's rules, working across chat, Cowork and Claude Code. These three turn Claude into a sharper design partner. Each installs with one command in Terminal, and Claude Code picks them up on the next session.</p>
+    <h2>Three design skills to start with</h2>
+    <p>Skills are add-on instruction packs from an open catalog at skills.sh. A skill is a folder of instructions Claude applies on its own when the task matches &mdash; the portable version of Cursor’s rules, working across chat, Cowork and Claude Code. These three turn Claude into a sharper design partner. Each installs with one command in Terminal, and Claude Code picks them up on the next session.</p>
   </div>
   <div class="skill-card">
     <div class="skill-name">
@@ -686,7 +694,7 @@
       <a href="https://skills.sh/pbakaus/impeccable/impeccable" rel="noopener">skills.sh page</a>
     </div>
     <div class="skill-body">
-      <p>The interface workshop. One skill with modes for building, auditing, critiquing, animating, and polishing UI. In Claude Code you call it directly: <em>/impeccable audit</em>, <em>/impeccable polish</em>, and so on.</p>
+      <p>The interface workshop. One skill with modes for building, auditing, critiquing, animating, and polishing UI. In Claude Code you call it directly: <em>/impeccable audit</em>, <em>/impeccable polish</em>, and so on.</p>
       <code class="cmd">npx skills add pbakaus/impeccable@impeccable</code>
     </div>
   </div>
@@ -696,7 +704,7 @@
       <a href="https://skills.sh/emilkowalski/skills/emil-design-eng" rel="noopener">skills.sh page</a>
     </div>
     <div class="skill-body">
-      <p>Emil Kowalski's design-engineering philosophy: polish, animation decisions, and the invisible details that make software feel expensive. Fires when you ask Claude to polish or review an interface.</p>
+      <p>Emil Kowalski’s design-engineering philosophy: polish, animation decisions, and the invisible details that make software feel expensive. Fires when you ask Claude to polish or review an interface.</p>
       <code class="cmd">npx skills add emilkowalski/skills@emil-design-eng</code>
     </div>
   </div>
@@ -706,11 +714,11 @@
       <a href="https://skills.sh/leonxlnx/taste-skill/design-taste-frontend" rel="noopener">skills.sh page</a>
     </div>
     <div class="skill-body">
-      <p>Anti-template rules for landing pages and portfolios: it forces a stated design direction before any markup and bans the cliches AI-built pages drift into. Fires on its own when you build a page. This guide was built under its rules.</p>
+      <p>Anti-template rules for landing pages and portfolios: it forces a stated design direction before any markup and bans the cliches AI-built pages drift into. Fires on its own when you build a page. This guide was built under its rules.</p>
       <code class="cmd">npx skills add leonxlnx/taste-skill@design-taste-frontend</code>
     </div>
   </div>
-  <p class="skills-note">How to install: open Terminal on your Mac, paste one line from above, press Return. The skill lands in your Claude skills folder and loads by itself. Not a Terminal person? Paste the same line into Claude Code and ask it to run the install for you.</p>
+  <p class="skills-note">How to install: open Terminal on your Mac, paste one line from above, press Return. The skill lands in your Claude skills folder and loads by itself. Not a Terminal person? Paste the same line into Claude Code and ask it to run the install for you.</p>
 </section>
 
 <hr class="divider">
@@ -719,7 +727,7 @@
   <div class="sec-head">
     <div class="eyebrow">Once those feel normal</div>
     <h2>Five more packs worth having</h2>
-    <p>Installed exactly the same way. Adding them costs nothing until a task matches the description &mdash; a skill sits inert on disk until Claude decides it is relevant.</p>
+    <p>Installed exactly the same way. Adding them costs nothing until a task matches the description &mdash; a skill sits inert on disk until Claude decides it is relevant.</p>
   </div>
   <div class="skill-card">
     <div class="skill-name">
@@ -727,7 +735,7 @@
       <a href="https://github.com/addyosmani/web-quality-skills" rel="noopener">GitHub repo</a>
     </div>
     <div class="skill-body">
-      <p>A WCAG 2.2 audit: contrast, keyboard navigation, screen-reader support, markup semantics. Written by Addy Osmani, a web performance engineer at Google. Reach for it whenever you hand markup specs to a developer. Performance, Core Web Vitals and SEO skills arrive in the same pack.</p>
+      <p>A WCAG 2.2 audit: contrast, keyboard navigation, screen-reader support, markup semantics. Written by Addy Osmani, a web performance engineer at Google. Reach for it whenever you hand markup specs to a developer. Performance, Core Web Vitals and SEO skills arrive in the same pack.</p>
       <code class="cmd">npx skills add addyosmani/web-quality-skills</code>
     </div>
   </div>
@@ -737,7 +745,7 @@
       <a href="https://skills.sh/arvindrk/extract-design-system/extract-design-system" rel="noopener">skills.sh page</a>
     </div>
     <div class="skill-body">
-      <p>Point it at any live page and it pulls the fonts, colours and spacing into starter token files. The quickest way to see what a site actually ships, and to compare that against the design system in Figma.</p>
+      <p>Point it at any live page and it pulls the fonts, colours and spacing into starter token files. The quickest way to see what a site actually ships, and to compare that against the design system in Figma.</p>
       <code class="cmd">npx skills add arvindrk/extract-design-system</code>
     </div>
   </div>
@@ -747,7 +755,7 @@
       <a href="https://skills.sh/hardikpandya/stop-slop/stop-slop" rel="noopener">skills.sh page</a>
     </div>
     <div class="skill-body">
-      <p>Strips the AI fingerprint out of prose: throat-clearing openers, the endless &ldquo;not X but Y&rdquo;, the dramatic one-line paragraph, the em dash before a revelation. Scores the text and lists concrete replacements rather than rewriting behind your back.</p>
+      <p>Strips the AI fingerprint out of prose: throat-clearing openers, the endless &ldquo;not X but Y&rdquo;, the dramatic one-line paragraph, the em dash before a revelation. Scores the text and lists concrete replacements rather than rewriting behind your back.</p>
       <code class="cmd">npx skills add hardikpandya/stop-slop</code>
     </div>
   </div>
@@ -757,7 +765,7 @@
       <a href="https://github.com/coreyhaines31/marketingskills" rel="noopener">GitHub repo</a>
     </div>
     <div class="skill-body">
-      <p>A large marketing pack, of which three earn their place for a designer. <em>copywriting</em> writes page copy from scratch, after pulling the job of the page, the audience and the product out of you first. <em>copy-editing</em> runs seven passes over copy that already exists. <em>cro</em> explains why a page or a form does not convert, from nothing but a link.</p>
+      <p>A large marketing pack, of which three earn their place for a designer. <em>copywriting</em> writes page copy from scratch, after pulling the job of the page, the audience and the product out of you first. <em>copy-editing</em> runs seven passes over copy that already exists. <em>cro</em> explains why a page or a form does not convert, from nothing but a link.</p>
       <code class="cmd">npx skills add coreyhaines31/marketingskills</code>
     </div>
   </div>
@@ -767,35 +775,35 @@
       <a href="https://github.com/assimovt/productskills" rel="noopener">GitHub repo</a>
     </div>
     <div class="skill-body">
-      <p>Research and discovery, each skill built on a named framework: <em>user-interview</em> on the Mom Test, <em>research-synthesis</em> for turning notes into insights, <em>opportunity-mapping</em> after Teresa Torres, <em>prd-writing</em>. Worth a look if you run interviews or usability sessions.</p>
+      <p>Research and discovery, each skill built on a named framework: <em>user-interview</em> on the Mom Test, <em>research-synthesis</em> for turning notes into insights, <em>opportunity-mapping</em> after Teresa Torres, <em>prd-writing</em>. Worth a look if you run interviews or usability sessions.</p>
       <code class="cmd">npx skills add assimovt/productskills</code>
     </div>
   </div>
-  <p class="skills-note">One more that pays for itself: <code>npx skills add vercel-labs/skills</code> installs <em>find-skills</em>, which answers &ldquo;is there a skill for this?&rdquo; by searching the public repositories for you.</p>
+  <p class="skills-note">One more that pays for itself: <code>npx skills add vercel-labs/skills</code> installs <em>find-skills</em>, which answers &ldquo;is there a skill for this?&rdquo; by searching the public repositories for you.</p>
 </section>
 
 <hr class="divider">
 
 <section id="catalog" class="wrap">
   <div class="sec-head">
-    <div class="eyebrow">The thing nobody tells you</div>
-    <h2>Keep a catalog of what you installed</h2>
-    <p>Claude has no built-in list of your skills. After a dozen installs you stop remembering what you have, and a skill you have forgotten is a skill you never use. The fix is a page you can open and search &mdash; one that rebuilds itself from the folder where the skills actually live, and that you can publish so it is one bookmark away.</p>
+    <div class="eyebrow">The thing nobody tells you</div>
+    <h2>Keep a catalog of what you installed</h2>
+    <p>Claude has no built-in list of your skills. After a dozen installs you stop remembering what you have, and a skill you have forgotten is a skill you never use. The fix is a page you can open and search &mdash; one that rebuilds itself from the folder where the skills actually live, and that you can publish so it is one bookmark away.</p>
   </div>
   <div class="steps">
     <div class="step">
       <div class="step-n">1</div>
       <div>
-        <h3>Open Claude Code in an empty folder</h3>
-        <p>In Terminal, three commands. The folder holds the generator, not the skills themselves.</p>
+        <h3>Open Claude Code in an empty folder</h3>
+        <p>In Terminal, three commands. The folder holds the generator, not the skills themselves.</p>
         <code class="cmd">mkdir ~/skills-catalog &amp;&amp; cd ~/skills-catalog &amp;&amp; claude</code>
       </div>
     </div>
     <div class="step">
       <div class="step-n">2</div>
       <div>
-        <h3>Paste this and let it work</h3>
-        <p>It reads your skills folder, writes one self-contained page, and gives you a way to rebuild it later.</p>
+        <h3>Paste this and let it work</h3>
+        <p>It reads your skills folder, writes one self-contained page, and gives you a way to rebuild it later.</p>
         <code class="prompt">Build me a single-file catalog of the Agent Skills installed on this Mac.
 
 Read every folder in ~/.claude/skills, and ~/.agents/skills as well if it exists &mdash; the skills CLI installs there and symlinks into ~/.claude/skills. For each skill parse SKILL.md: the name, the description from the YAML front matter, the character count, whether it has a slash command, and whether it ships extra files.
@@ -810,19 +818,19 @@ Then tell me, step by step, how to publish it to GitHub Pages, assuming I have n
     <div class="step">
       <div class="step-n">3</div>
       <div>
-        <h3>Publish it</h3>
-        <p>Follow the steps Claude Code gives you at the end. You will end up with a private-looking but public URL of the form <em>your-name.github.io/skills-catalog</em>. Keep it public if you want to share it with the team, and keep company detail out of the descriptions if you do.</p>
+        <h3>Publish it</h3>
+        <p>Follow the steps Claude Code gives you at the end. You will end up with a private-looking but public URL of the form <em>your-name.github.io/skills-catalog</em>. Keep it public if you want to share it with the team, and keep company detail out of the descriptions if you do.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-n">4</div>
       <div>
         <h3>Make it keep itself current</h3>
-        <p>Ask for one more thing: <em>&ldquo;add a background job that rebuilds and republishes the page whenever my skills folder changes&rdquo;</em>. After that the catalog is never stale, and you never again wonder what you installed three weeks ago.</p>
+        <p>Ask for one more thing: <em>&ldquo;add a background job that rebuilds and republishes the page whenever my skills folder changes&rdquo;</em>. After that the catalog is never stale, and you never again wonder what you installed three weeks ago.</p>
       </div>
     </div>
   </div>
-  <p class="skills-note">Worth knowing before you start: the page counts what is <strong>installed</strong>, not what is useful. Mine sits at 151 because packs arrive in bulk, and perhaps forty of those actually touch my work. A catalog is how you notice that.</p>
+  <p class="skills-note">Worth knowing before you start: the page counts what is <strong>installed</strong>, not what is useful. Mine sits at 151 because packs arrive in bulk, and perhaps forty of those actually touch my work. A catalog is how you notice that.</p>
 </section>
 
 <hr class="divider">
@@ -830,42 +838,42 @@ Then tell me, step by step, how to publish it to GitHub Pages, assuming I have n
 <section id="week" class="wrap">
   <div class="sec-head">
     <div class="eyebrow">Your first week</div>
-    <h2>Five moves to feel at home</h2>
+    <h2>Five moves to feel at home</h2>
   </div>
   <div class="steps">
     <div class="step">
       <div class="step-n">1</div>
       <div>
         <h3>Install Claude Desktop</h3>
-        <p>Get it at claude.ai/download, sign in with your work account, and pin it to the Dock. Learn the Quick Entry shortcut so Claude is one keystroke away.</p>
+        <p>Get it at claude.ai/download, sign in with your work account, and pin it to the Dock. Learn the Quick Entry shortcut so Claude is one keystroke away.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-n">2</div>
       <div>
         <h3>Create your first Project</h3>
-        <p>One for the product you design most. Upload brand guidelines and a couple of key specs, then write three lines of instructions about tone and format you expect.</p>
+        <p>One for the product you design most. Upload brand guidelines and a couple of key specs, then write three lines of instructions about tone and format you expect.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-n">3</div>
       <div>
         <h3>Build one artifact</h3>
-        <p>Ask for something real: "an interactive mockup of a settings page with three toggle states". Iterate on it in the panel. This is the moment Claude clicks for most designers.</p>
+        <p>Ask for something real: “an interactive mockup of a settings page with three toggle states”. Iterate on it in the panel. This is the moment Claude clicks for most designers.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-n">4</div>
       <div>
         <h3>Run one Cowork task</h3>
-        <p>Copy a messy folder (research notes, screenshots, exports) and let Cowork organize or summarize it. Watch it work, and redirect it mid-task once to prove that you can.</p>
+        <p>Copy a messy folder (research notes, screenshots, exports) and let Cowork organize or summarize it. Watch it work, and redirect it mid-task once to prove that you can.</p>
       </div>
     </div>
     <div class="step">
       <div class="step-n">5</div>
       <div>
         <h3>Connect Figma</h3>
-        <p>Add the Figma connector in settings, then paste a Figma link into a chat and ask Claude to describe or critique the frame. After that you stop copy-pasting design context by hand.</p>
+        <p>Add the Figma connector in settings, then paste a Figma link into a chat and ask Claude to describe or critique the frame. After that you stop copy-pasting design context by hand.</p>
       </div>
     </div>
   </div>
@@ -875,33 +883,33 @@ Then tell me, step by step, how to publish it to GitHub Pages, assuming I have n
 
 <section id="tips" class="wrap">
   <div class="sec-head">
-    <h2>Habits of a heavy user</h2>
-    <p>Working patterns that survived months of daily use. Steal them from day one.</p>
+    <h2>Habits of a heavy user</h2>
+    <p>Working patterns that survived months of daily use. Steal them from day one.</p>
   </div>
   <div class="tips">
     <div class="tip">
       <h3><span>01</span>One chat, one task</h3>
-      <p>Start a fresh chat for each piece of work instead of stretching one conversation for a week. Fresh chats stay sharp; endless ones drift and slow down.</p>
+      <p>Start a fresh chat for each piece of work instead of stretching one conversation for a week. Fresh chats stay sharp; endless ones drift and slow down.</p>
     </div>
     <div class="tip">
       <h3><span>02</span>Run your work as tickets</h3>
-      <p>Keep a simple numbered backlog (DS-001, DS-002) in a file and tell Claude which ticket the chat is for. Small tickets can share a chat; a big one gets its own.</p>
+      <p>Keep a simple numbered backlog (DS-001, DS-002) in a file and tell Claude which ticket the chat is for. Small tickets can share a chat; a big one gets its own.</p>
     </div>
     <div class="tip">
-      <h3><span>03</span>End every session with a handoff</h3>
-      <p>Before closing, ask: <em>"Write a handoff: current state, what changed, what is next."</em> Save it next to the work. The next chat starts from that file instead of your memory.</p>
+      <h3><span>03</span>End every session with a handoff</h3>
+      <p>Before closing, ask: <em>“Write a handoff: current state, what changed, what is next.”</em> Save it next to the work. The next chat starts from that file instead of your memory.</p>
     </div>
     <div class="tip">
-      <h3><span>04</span>Ask for a kickoff prompt</h3>
-      <p>Also ask: <em>"Write the opening prompt for the next session into a file."</em> Next time you paste one line and the new chat picks up with full context.</p>
+      <h3><span>04</span>Ask for a kickoff prompt</h3>
+      <p>Also ask: <em>“Write the opening prompt for the next session into a file.”</em> Next time you paste one line and the new chat picks up with full context.</p>
     </div>
     <div class="tip">
-      <h3><span>05</span>Let Claude pick the model and the effort</h3>
-      <p>Finish with: <em>"Which model should run the next batch, and how hard should it think?"</em> Routine mechanics go to the fast model on low effort; judgment calls go to the deep models. You stop guessing.</p>
+      <h3><span>05</span>Let Claude pick the model and the effort</h3>
+      <p>Finish with: <em>“Which model should run the next batch, and how hard should it think?”</em> Routine mechanics go to the fast model on low effort; judgment calls go to the deep models. You stop guessing.</p>
     </div>
     <div class="tip">
-      <h3><span>06</span>Say how hard the task is</h3>
-      <p>Claude calibrates to your framing. "Routine rename, keep it quick" and "this decision is expensive if wrong, think it through" produce different depths of work.</p>
+      <h3><span>06</span>Say how hard the task is</h3>
+      <p>Claude calibrates to your framing. “Routine rename, keep it quick” and “this decision is expensive if wrong, think it through” produce different depths of work.</p>
     </div>
   </div>
 </section>
@@ -911,55 +919,55 @@ Then tell me, step by step, how to publish it to GitHub Pages, assuming I have n
 <section id="glossary" class="wrap">
   <div class="sec-head">
     <h2>The glossary</h2>
-    <p>The abbreviations and words you will meet, in plain English.</p>
+    <p>The abbreviations and words you will meet, in plain English.</p>
   </div>
   <dl class="gloss">
     <div class="gloss-item">
       <dt>Anthropic</dt>
-      <dd>The company that makes Claude, and the models you were already using inside Cursor.</dd>
+      <dd>The company that makes Claude, and the models you were already using inside Cursor.</dd>
     </div>
     <div class="gloss-item">
       <dt>Model</dt>
-      <dd>The "brain" answering you. Sonnet, Opus, Fable, and Haiku are models of different size and depth.</dd>
+      <dd>The “brain” answering you. Sonnet, Opus, Fable, and Haiku are models of different size and depth.</dd>
     </div>
     <div class="gloss-item">
       <dt>Token</dt>
-      <dd>The unit AI text is measured in. Roughly three quarters of a word. Usage limits count tokens, not messages.</dd>
+      <dd>The unit AI text is measured in. Roughly three quarters of a word. Usage limits count tokens, not messages.</dd>
     </div>
     <div class="gloss-item">
       <dt>Context window</dt>
-      <dd>How much a model can hold in mind at once: the chat so far plus your files. Claude's is large, which is why long documents work so well.</dd>
+      <dd>How much a model can hold in mind at once: the chat so far plus your files. Claude’s is large, which is why long documents work so well.</dd>
     </div>
     <div class="gloss-item">
       <dt>MCP</dt>
-      <dd>Model Context Protocol. The open standard that lets Claude connect to outside tools. Connectors are built on it.</dd>
+      <dd>Model Context Protocol. The open standard that lets Claude connect to outside tools. Connectors are built on it.</dd>
     </div>
     <div class="gloss-item">
       <dt>Artifact</dt>
-      <dd>A document, page, or working mini-app Claude creates in the side panel. Editable, publishable, shareable.</dd>
+      <dd>A document, page, or working mini-app Claude creates in the side panel. Editable, publishable, shareable.</dd>
     </div>
     <div class="gloss-item">
       <dt>Agent / agentic</dt>
-      <dd>AI that takes multi-step actions toward a goal instead of just answering. Cowork and Claude Code are agentic.</dd>
+      <dd>AI that takes multi-step actions toward a goal instead of just answering. Cowork and Claude Code are agentic.</dd>
     </div>
     <div class="gloss-item">
       <dt>Prompt</dt>
-      <dd>Whatever you type. With Claude, clear and direct beats clever. State the outcome, format, and length you want.</dd>
+      <dd>Whatever you type. With Claude, clear and direct beats clever. State the outcome, format, and length you want.</dd>
     </div>
     <div class="gloss-item">
       <dt>Research</dt>
-      <dd>A mode where Claude searches the web and your connected tools for several minutes, then writes a report with sources. Far past what @web gave you.</dd>
+      <dd>A mode where Claude searches the web and your connected tools for several minutes, then writes a report with sources. Far past what @web gave you.</dd>
     </div>
     <div class="gloss-item">
       <dt>Usage limits</dt>
-      <dd>Instead of Cursor's monthly credit, Claude uses rolling windows. If you hit a limit mid-day, it refills after a few hours. Heavy Cowork runs use more than chat.</dd>
+      <dd>Instead of Cursor’s monthly credit, Claude uses rolling windows. If you hit a limit mid-day, it refills after a few hours. Heavy Cowork runs use more than chat.</dd>
     </div>
   </dl>
 </section>
 
 <footer class="wrap">
   <div class="foot-inner">
-    <div>An internal onboarding guide for a design team. Not an official Anthropic publication.</div>
+    <div>An internal onboarding guide for a design team. Not an official Anthropic publication.</div>
     <div><a href="https://claude.ai" rel="noopener">claude.ai</a></div>
   </div>
 </footer>
